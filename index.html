@@ -251,6 +251,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 .shot.tall img{max-height:640px;object-fit:cover;object-position:top}
 .inset{position:absolute;width:34%;height:auto;right:-4%;bottom:-8%;border-radius:12px;overflow:hidden;border:4px solid var(--panel);box-shadow:0 18px 36px -18px rgba(19,32,29,.6)}
 .inset.phone{width:23%;bottom:-6%}
+.inset.wide{width:58%;bottom:-10%}
 .case-body h3{margin:.5rem 0 .9rem}
 .client{display:flex;align-items:center;gap:.55rem;font-weight:600;font-size:.95rem;color:var(--ink-2)}
 .case-body p{color:var(--ink-2);margin-bottom:1rem;max-width:36em}
@@ -433,7 +434,7 @@ footer a{color:#cfdad6}
   <div class="wrap">
     <div class="sec-head">
       <h2 id="work-title">Recent work</h2>
-      <p>Real clients, real launches. Every project below is live, so you can open it right now.</p>
+      <p>Real clients, real launches. Most projects below are live, so you can open them right now.</p>
     </div>
 
     <article class="case">
@@ -591,6 +592,26 @@ footer a{color:#cfdad6}
         <div class="links"><a href="https://macplussupport-office.vercel.app/" target="_blank" rel="noopener">Open the live app</a><a href="https://github.com/MacSupportPlus/macplussupport-office" target="_blank" rel="noopener">Read the code on GitHub</a></div>
       </div>
     </article>
+    <article class="case flip" id="shopify-demo">
+      <div class="case-media">
+        <div class="shot">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>ridgeline-coffee-demo.myshopify.com</span></div>
+          <img src="img/ridgeline-shopify.jpg" width="1000" height="640" alt="Ridgeline Coffee product page: a light-roast coffee bag next to a 'Buy 2, save 10%' block and an 'About this coffee' panel with a five-dot roast meter, origin, process and tasting notes" loading="lazy">
+        </div>
+        <img class="inset wide" src="img/ridgeline-cart.jpg" width="700" height="245" alt="Cart showing the Buy 2, save 10% discount applied and a bar reading 'You're $17.60 away from free shipping'" loading="lazy">
+      </div>
+      <div class="case-body">
+        <span class="client">Portfolio build, Shopify theme development</span>
+        <h3>A custom Shopify theme that sells more per order</h3>
+        <p>A demo coffee store built on Shopify's Dawn theme, with the customizations store owners ask for most. Everything is editable in Shopify's theme editor, so the owner changes copy, offers and thresholds without touching code.</p>
+        <ul class="did">
+          <li><strong>Product details from custom fields:</strong> a roast meter, origin, process and tasting notes pulled from Shopify metafields, and hidden automatically on products that don't have them.</li>
+          <li><strong>One-click "Buy 2, save 10%":</strong> a custom block adds two of the chosen size and grind through Shopify's cart API and opens the cart without a page reload. The discount itself runs as a Shopify automatic discount, so pricing stays in the admin.</li>
+          <li><strong>Free-shipping progress bar</strong> in the cart that updates with every change, plus an editable testimonials section that swipes on phones.</li>
+        </ul>
+        <div class="stack"><span>Shopify Liquid</span><span>JavaScript</span><span>Cart AJAX API</span><span>Metafields</span><span>Automatic discounts</span><span>Dawn</span></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -608,7 +629,7 @@ footer a{color:#cfdad6}
       </div>
       <div class="svc">
         <h3>Online stores</h3>
-        <p>Custom storefronts or a cleaner setup on the platform you already use, with Stripe checkout, inventory, and an admin you can run yourself.</p>
+        <p>Custom storefronts, Shopify theme customization, or a cleaner setup on the platform you already use, with Stripe checkout, inventory, and an admin you can run yourself.</p>
         <span class="price">From $3,500 <small>usually 4–8 weeks</small></span>
       </div>
       <div class="svc">
