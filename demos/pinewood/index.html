@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinewood Recovery Studio: booking + payments demo | Jason McElvain</title>
+<meta name="robots" content="noindex">
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:12vh auto;padding:0 20px;color:#1E2B27;line-height:1.6}a.btn{display:inline-block;background:#2F5D50;color:#fff;padding:14px 26px;border-radius:40px;text-decoration:none;font-weight:600}code{background:#EEF4F1;padding:1px 6px;border-radius:6px}</style>
+</head><body>
+<h1>Pinewood Recovery Studio</h1>
+<p>A booking + payments demo for a fictional Raleigh recovery spa, built by <a href="/">Jason McElvain</a> as a custom WordPress plugin: real-time availability, prepaid packages that deduct automatically, deposits, cancellations, and Stripe Checkout (simulated here, so no card is needed).</p>
+<p>It runs a full copy of WordPress in your browser, so the first load takes 20 to 40 seconds. To try a package booking, use <code>demo@pinewood.test</code> and phone <code>919-555-0100</code>. The admin dashboard is under <strong>Bookings</strong> in wp-admin.</p>
+<p><a class="btn" id="go" href="#">Open the live demo</a></p>
+<p><small>Plugin source: <a href="pinewood-booking.zip">pinewood-booking.zip</a></small></p>
+<script>
+var bp=location.origin+'/demos/pinewood/blueprint.json';
+document.getElementById('go').href='https://playground.wordpress.net/?blueprint-url='+encodeURIComponent(bp);
+</script>
+</body></html>
