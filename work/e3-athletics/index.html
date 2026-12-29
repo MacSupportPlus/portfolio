@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E3 Athletics: Speed Fix Case Study | Jason McElvain</title>
+<meta name="description" content="A live WordPress site for a sports training business, taken from 36 to 85 on Google PageSpeed. Page weight cut from 28 MB to 5.8 MB, layout jumping eliminated.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{--ink:#1c2230;--muted:#525b6b;--line:#e4e1da;--bg:#f6f4ef;--bad:#c0392b;--good:#0b7a3e;--navy:#1d3557}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+a{color:#1f5f85}
+header{padding:56px 0 34px;background:var(--bg);border-bottom:1px solid var(--line)}
+.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:10px 0 14px;color:var(--navy)}
+.lede{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:760px;margin:0}
+section{padding:48px 0}
+h2{font-size:clamp(24px,3.2vw,31px);color:var(--navy);margin:0 0 18px;line-height:1.2}
+.shot{border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 8px 24px rgba(20,30,50,.08)}
+.shot img{display:block;width:100%;height:auto}
+.cap{font-size:14px;color:var(--muted);margin-top:8px}
+.score{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin:6px 0 24px}
+.g{text-align:center;font-size:14px;color:var(--muted)}
+.g b{display:flex;align-items:center;justify-content:center;width:92px;height:92px;margin:0 auto 6px;border-radius:50%;border:7px solid;font:700 30px ui-monospace,Menlo,monospace}
+.g.bad b{border-color:var(--bad);color:var(--bad)}.g.good b{border-color:#18b45b;color:var(--good)}
+.arrow{font-size:34px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.b{color:var(--bad);font-weight:700}td.a{color:var(--good);font-weight:700}
+.alt{background:var(--bg)}
+.fixes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.fix{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px}
+.fix h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
+.fix p{margin:0;color:var(--muted);font-size:16px}
+.src{font-size:14px;color:var(--muted)}
+.cta{background:var(--navy);color:#fff;border-radius:14px;padding:32px}
+.cta h2{color:#fff}.cta p{color:#d9e2ee;max-width:660px}
+.btn{display:inline-block;padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none;background:#fff;color:var(--navy)}
+footer{padding:30px 0;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">Client case study · WordPress speed fix</div>
+<h1>E3 Athletics: 36 → 85 on Google PageSpeed</h1>
+<p class="lede">E3 Athletics runs speed, agility and skill training for athletes at every level, and their site is where people find programs and book sessions. On a phone it was downloading 28 MB and the page jumped around while it loaded. I fixed it in one morning without changing the design.</p>
+</div></header>
+
+<main>
+<section><div class="wrap">
+<div class="shot"><img src="e3-home.jpg" width="1426" height="690" alt="The E3 Athletics home page: logo, menu, and the hero headline Build Faster. Jump Higher. Play Stronger."></div>
+<p class="cap">Same site, same look. Everything changed under the hood.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Google PageSpeed Insights, mobile</h2>
+<div class="score"><div class="g bad"><b>36</b>Before</div><div class="arrow">→</div><div class="g good"><b>85</b>After</div></div>
+<table>
+<thead><tr><th>Measure (mobile)</th><th>Before</th><th>After</th></tr></thead>
+<tbody>
+<tr><td>Page weight</td><td class="b">27.9 MB</td><td class="a">5.8 MB</td></tr>
+<tr><td>Page jumping while it loads (Layout Shift)</td><td class="b">0.567</td><td class="a">0</td></tr>
+<tr><td>First text on screen</td><td class="b">4.0 s</td><td class="a">1.5 s</td></tr>
+<tr><td>Main content visible (Largest Contentful Paint)</td><td class="b">6.5 s</td><td class="a">4.2 s</td></tr>
+<tr><td>Time the page is frozen (Total Blocking Time)</td><td class="b">380 ms</td><td class="a">30 ms</td></tr>
+</tbody>
+</table>
+<p class="src">Reports: <a href="https://pagespeed.web.dev/analysis/https-eiiiathletics-com/tatti4a0iqhop1v1sc1w23?form_factor=mobile">before</a> · <a href="https://pagespeed.web.dev/analysis/https-eiiiathletics-com/mzc4t7ut9ymn58ma4j0h80?form_factor=mobile">after</a> (Dec 29, 2026). Scores move a few points between runs.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>What I changed</h2>
+<div class="fixes">
+<div class="fix"><h3>The hero video</h3><p>The background video was a 26 MB .mov file straight off a camera. I converted it to a 3.9 MB MP4 at the right size for the screen, same 43-second clip, and added a still image that shows instantly while it loads.</p></div>
+<div class="fix"><h3>Photos</h3><p>Three full-size phone screenshots (one was a 1.4 MB PNG) shown at postcard size. Resized and converted to WebP: 50–80 KB each.</p></div>
+<div class="fix"><h3>The jumping header</h3><p>The theme was holding back the header's size rules until after the page drew, so the logo showed up huge and then shrank, shoving everything down. I moved those few rules into the page head. Layout shift went from 0.567 to 0.</p></div>
+<div class="fix"><h3>Scripts and styles</h3><p>Turned on minifying and script deferral in SiteGround's Speed Optimizer, then retested the booking form, program pages and menus to make sure nothing broke.</p></div>
+<div class="fix"><h3>Safe to undo</h3><p>Took a full site backup before touching anything, and every change is a setting or a swapped file, not a rebuild.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap"><div class="cta">
+<h2>Is your WordPress site slow?</h2>
+<p>Send me the link. I'll run the same check for free and tell you the few fixes that matter most. You keep your design.</p>
+<a class="btn" href="/#contact">Get a free speed check</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">Maintained by <a href="/">Jason McElvain</a>, WordPress developer in Raleigh, NC.</div></footer>
+</body>
+</html>
