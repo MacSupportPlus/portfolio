@@ -454,13 +454,14 @@ footer a{color:#cfdad6}
           <li><strong>Owner-only admin panel</strong> to edit products, prices, per-size stock, and view orders, backed by a live Postgres database.</li>
           <li><strong>Solved a hosting blocker:</strong> Prisma's query engine can't run on Cloudflare Workers, so I kept Prisma for the schema and switched runtime queries to Kysely over Neon's HTTP driver. Verified in the real Workers runtime, not just locally.</li>
           <li><strong>Launched on the brand's own domain</strong> on Cloudflare at about 1.2 MB, with every DNS and email record copied over before the switch.</li>
+          <li><strong>Made it findable on Google:</strong> a sitemap built from the live catalog, product data with price, stock and a 30-day return policy for Google's free Shopping listings, new returns and contact pages, and Search Console set up with the sitemap submitted.</li>
         </ul>
         <figure class="quote">
           <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>“Great work! My site was a bit outdated and approaching my 5 yr anniversary, I wanted to revamp it and I’ll say perfect execution! My new and improved website is so nice and sleek while still keeping that grit energy that my brand wanted to portray!”</blockquote>
           <figcaption>Sharif Cobb, Owner &amp; CEO, Lower Echelon Worldwide</figcaption>
         </figure>
-        <div class="stack"><span>Next.js</span><span>TypeScript</span><span>Postgres (Neon)</span><span>Kysely</span><span>Cloudflare Workers</span><span>GSAP</span><span>Stripe (in progress)</span></div>
+        <div class="stack"><span>Next.js</span><span>TypeScript</span><span>Postgres (Neon)</span><span>Kysely</span><span>Cloudflare Workers</span><span>GSAP</span><span>Stripe</span><span>Technical SEO</span></div>
         <div class="links"><a href="https://www.lowerechelonworldwide.com" target="_blank" rel="noopener">Visit the live store</a><a href="https://github.com/MacSupportPlus/lower-echelon-storefront" target="_blank" rel="noopener">Read the code on GitHub</a></div>
       </div>
     </article>
@@ -682,7 +683,28 @@ footer a{color:#cfdad6}
       </div>
     </article>
 
-    <article class="case flip" id="speed-demo">
+    <article class="case flip" id="shea-of-sunshine">
+      <div class="case-media">
+        <div class="shot">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>sheaofsunshine.com</span></div>
+          <img src="img/shea-of-sunshine.jpg" width="1200" height="632" alt="Shea of Sunshine before and after: the old paid-theme homepage next to the new sunflower design, PageSpeed 67 to 93" loading="lazy">
+        </div>
+      </div>
+      <div class="case-body">
+        <span class="client">Client, Shea of Sunshine Cosmetics (WordPress, WooCommerce)</span>
+        <h3>Skin care store redesign: 67 to 93 on PageSpeed</h3>
+        <p>A small-batch skin care brand I host and maintain. The homepage was downloading 16 MB, the paid theme was years out of date and couldn't be updated without a license, and a security scanner was flagging it. I rebuilt the front end on a free block theme in one afternoon, without taking the shop offline.</p>
+        <ul class="did">
+          <li><strong>Built in preview, switched on in seconds:</strong> the new header, homepage, footer and About page were built in WordPress's theme preview, so shoppers never saw a half-finished site.</li>
+          <li><strong>Fast and light:</strong> photos converted to WebP, homepage down from 16 MB to under 2 MB, main image on phones from 22.5 s to 3.2 s. Accessibility and Best Practices both score 100.</li>
+          <li><strong>Secure and easy to edit:</strong> PHP upgraded, every plugin updated, the abandoned theme and plugin removed, security scan now clean. Everything is standard blocks, so the owner can edit it herself.</li>
+        </ul>
+        <div class="stack"><span>WordPress</span><span>WooCommerce</span><span>Block theme</span><span>Core Web Vitals</span><span>Security updates</span></div>
+        <div class="links"><a href="https://sheaofsunshine.com" target="_blank" rel="noopener">Visit the live site</a></div>
+      </div>
+    </article>
+
+    <article class="case" id="speed-demo">
       <div class="case-media">
         <div class="shot">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Oak City Plumbing: before and after</span></div>
